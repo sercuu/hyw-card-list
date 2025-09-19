@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-poppins: Poppins, sans-serif;
+}
+
+/* Avoid duplications */
+@layer utilities {
+  .layout {
+    @apply max-w-7xl mx-auto p-4;
+  }
+  .card-layout {
+    @apply grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4;
+  }
+}
