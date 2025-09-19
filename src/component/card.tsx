@@ -82,7 +82,6 @@ const Card: React.FC<CardProps & React.HTMLAttributes<HTMLDivElement>> = (
       tabIndex={0}
       {...props}
     >
-      {props.type}
       <CardHeader
         title={title}
         id={`forum-title-${title.replace(/\s+/g, "-").toLowerCase()}`}
@@ -119,7 +118,6 @@ const Card: React.FC<CardProps & React.HTMLAttributes<HTMLDivElement>> = (
       tabIndex={0}
       {...props}
     >
-      {props.type}
       <CardImage image={image} title={title} summary={summary} />
       <div className="flex flex-col gap-2 p-4">
         <CardHeader
@@ -150,7 +148,6 @@ const Card: React.FC<CardProps & React.HTMLAttributes<HTMLDivElement>> = (
       tabIndex={0}
       {...props}
     >
-      {props.type}
       <CardHeader
         title={title}
         id={`research-title-${title.replace(/\s+/g, "-").toLowerCase()}`}
